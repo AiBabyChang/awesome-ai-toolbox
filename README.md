@@ -14,10 +14,11 @@
 | [📊 金融数据](#-金融数据) | 4 |
 | [🆓 免费资源](#-免费资源) | 4 |
 | [⚡ 效率工具](#-效率工具) | 306 |
-| [📚 学习资源](#-学习资源) | 84 |
+| [📚 学习资源](#-学习资源) | 85 |
 | [📦 其他](#其他) | 6 |
+| [📦 开发工具](#其他) | 1 |
 
-**共收录 422 个项目**（更新至 2026-08-26）
+**共收录 424 个项目**（更新至 2026-12-23）
 
 ---
 
@@ -2543,6 +2544,12 @@
 - 🏷️ 标签：`资料合集` · `GitHubDaily精选`
 - 📅 收录：2026-08-26 · [原帖](https://github.com/GitHubDaily/GitHubDaily)
 
+### [Anthropic Crypto-Notes](https://github.com/anthropics/crypto-notes) ⭐1057
+> Anthropic官方密码学笔记 用Lean形式化验证AI时代的安全证明
+
+- 🏷️ 标签：`security` · `cryptography` · `formal-verification`
+- 📅 收录：2026-12-23 · [原帖](HN)
+
 ---
 
 ## 📦 其他
@@ -2582,6 +2589,16 @@
 
 - 🏷️ 标签：`GitHubDaily精选`
 - 📅 收录：2026-08-26 · [原帖](https://github.com/GitHubDaily/GitHubDaily)
+
+---
+
+## 📦 开发工具
+
+### [Blood](https://github.com/anomalyco/blood) ⭐4444
+> 极快的系统级编程语言 主打性能与简洁 HN今日388赞热帖
+
+- 🏷️ 标签：`programming-language` · `performance`
+- 📅 收录：2026-12-23 · [原帖](HN)
 
 ---
 
